@@ -154,13 +154,13 @@ I'm particularly interested in the engineering decisions behind reliable softwar
 ### Languages
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,php,r&theme=dark&perline=8" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,r&theme=dark&perline=8" alt="Programming languages" />
 </a>
 
 <br/>
 <br/>
 
-`Python` &nbsp; `C++` &nbsp; `JavaScript` &nbsp; `TypeScript` &nbsp; `PHP` &nbsp; `R` &nbsp; `SQL`
+`Python` &nbsp; `C++` &nbsp; `JavaScript` &nbsp; `TypeScript`  &nbsp; `R` &nbsp; `SQL`
 
 <br/>
 
