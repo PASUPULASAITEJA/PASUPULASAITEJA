@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,20:171332,45:312E81,70:5B21B6,100:8B5CF6&height=260&section=header&text=Pasupula%20Sai%20Teja&fontSize=56&fontAlignY=38&fontColor=FFFFFF&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%20%20%E2%80%A2%20%20%20ARTIFICIAL%20INTELLIGENCE%20%20%20%E2%80%A2%20%20%20CLOUD&descSize=15&descAlignY=57&descColor=DDD6FE" alt="Pasupula Sai Teja" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,20:171332,45:312E81,70:5B21B6,100:8B5CF6&height=260&section=header&text=Pasupula%20Sai%20Teja&fontSize=56&fontAlignY=38&fontColor=FFFFFF&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%20%20%E2%80%A2%20%20%20ARTIFICIAL%20INTELLIGENCE%20%20%20%E2%80%A2%20%20%20CLOUD&descSize=15&descAlignY=57&descColor=DDD6FE" alt="PASUPULA SAI TEJA" />
 
 <a href="https://github.com/PASUPULASAITEJA">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&repeat=true&width=800&height=60&lines=Engineering+AI-powered+applications.;Building+scalable+backend+systems.;Designing+cloud-native+architectures.;Exploring+Computer+Vision+%26+Generative+AI.;Learning.+Building.+Improving." alt="Animated introduction" />
