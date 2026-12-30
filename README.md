@@ -803,48 +803,7 @@ Represented NMIMS Hyderabad in the Automation & Generative AI Hackathon as part 
 
 ---
 
-## Coding Profiles
 
-<div align="center">
-
-<a href="https://leetcode.com/u/PASUPULA_SAI_TEJA/">
-  <img src="https://img.shields.io/badge/LeetCode-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white" height="36" alt="LeetCode profile" />
-</a>
-&nbsp;
-<a href="https://www.geeksforgeeks.org/explore">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-5B21B6?style=for-the-badge&logo=geeksforgeeks&logoColor=white" height="36" alt="GeeksforGeeks practice" />
-</a>
-&nbsp;
-<a href="https://www.hackerrank.com/domains/algorithms">
-  <img src="https://img.shields.io/badge/HackerRank-4338CA?style=for-the-badge&logo=hackerrank&logoColor=white" height="36" alt="HackerRank practice" />
-</a>
-&nbsp;
-<a href="https://www.codechef.com/practice">
-  <img src="https://img.shields.io/badge/CodeChef-312E81?style=for-the-badge&logo=codechef&logoColor=white" height="36" alt="CodeChef practice" />
-</a>
-
-<br/>
-<br/>
-
-<sub>LeetCode profile and competitive programming practice platforms</sub>
-
-<br/>
-<br/>
-
-<a href="https://leetcode.com/u/PASUPULA_SAI_TEJA/">
-  <img width="68%" src="https://leetcard.jacoblin.cool/PASUPULA_SAI_TEJA?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode statistics" />
-</a>
-
-<br/>
-<br/>
-
-`Arrays` &nbsp; `Strings` &nbsp; `Linked Lists` &nbsp; `Trees` &nbsp; `Graphs`
-
-`Dynamic Programming` &nbsp; `Greedy Algorithms` &nbsp; `Backtracking` &nbsp; `Binary Search`
-
-</div>
-
----
 
 ## GitHub Analytics
 
